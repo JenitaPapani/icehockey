@@ -1,0 +1,268 @@
+{
+ "state": {
+  "match_state": "Playing",
+  "period": 1,
+  "periods_total": 3,
+  "clock": 43.0,
+  "score": {
+   "Red": 0,
+   "Blue": 0
+  },
+  "shots": {
+   "Red": 0,
+   "Blue": 2
+  },
+  "puck": {
+   "x": 1049.5,
+   "y": 238.6,
+   "vx": 1.98,
+   "vy": -0.29,
+   "carrier": "Red_Center",
+   "last_touch_team": "Red"
+  },
+  "players": {
+   "Red_Goalie": {
+    "x": 115.4,
+    "y": 297.2,
+    "vx": 0.0,
+    "vy": 0.0,
+    "team": "Red",
+    "position": "Goalie",
+    "name": "Wall (Goalie)",
+    "has_puck": false
+   },
+   "Red_Defense": {
+    "x": 503.8,
+    "y": 303.9,
+    "vx": -5.19,
+    "vy": -0.32,
+    "team": "Red",
+    "position": "Defense",
+    "name": "Tank (Defense)",
+    "has_puck": false
+   },
+   "Red_Center": {
+    "x": 1032.7,
+    "y": 241.1,
+    "vx": 1.98,
+    "vy": -0.29,
+    "team": "Red",
+    "position": "Center",
+    "name": "Moose (Center)",
+    "has_puck": true
+   },
+   "Red_Wing": {
+    "x": 895.8,
+    "y": 412.3,
+    "vx": 5.2,
+    "vy": -0.14,
+    "team": "Red",
+    "position": "Wing",
+    "name": "Sparky (Wing)",
+    "has_puck": false
+   },
+   "Blue_Goalie": {
+    "x": 1081.9,
+    "y": 293.1,
+    "vx": 0.0,
+    "vy": 0.0,
+    "team": "Blue",
+    "position": "Goalie",
+    "name": "Brick (Goalie)",
+    "has_puck": false
+   },
+   "Blue_Defense": {
+    "x": 703.2,
+    "y": 277.3,
+    "vx": 5.19,
+    "vy": 0.33,
+    "team": "Blue",
+    "position": "Defense",
+    "name": "Frosty (Defense)",
+    "has_puck": false
+   },
+   "Blue_Center": {
+    "x": 624.1,
+    "y": 282.1,
+    "vx": 5.2,
+    "vy": 0.07,
+    "team": "Blue",
+    "position": "Center",
+    "name": "Glacier (Center)",
+    "has_puck": false
+   },
+   "Blue_Wing": {
+    "x": 653.2,
+    "y": 279.5,
+    "vx": 5.2,
+    "vy": 0.22,
+    "team": "Blue",
+    "position": "Wing",
+    "name": "Blizzard (Wing)",
+    "has_puck": false
+   }
+  },
+  "last_event": "Tank (Defense) feeds it over to Moose (Center).",
+  "event_count": 13
+ },
+ "events": [
+  {
+   "idx": 1,
+   "period": 1,
+   "clock": "1:00",
+   "type": "period_start",
+   "team": "",
+   "player": "",
+   "text": "Period 1 is under way!",
+   "detail": {
+    "period": 1
+   }
+  },
+  {
+   "idx": 2,
+   "period": 1,
+   "clock": "1:00",
+   "type": "faceoff",
+   "team": "",
+   "player": "",
+   "text": "Puck drops at center.",
+   "detail": {
+    "spot": "center"
+   }
+  },
+  {
+   "idx": 3,
+   "period": 1,
+   "clock": "0:59",
+   "type": "check",
+   "team": "Blue",
+   "player": "Glacier (Center)",
+   "text": "Glacier (Center) rubs Moose (Center) off the puck along the boards.",
+   "detail": {
+    "other": "Moose (Center)"
+   }
+  },
+  {
+   "idx": 4,
+   "period": 1,
+   "clock": "0:57",
+   "type": "shot",
+   "team": "Blue",
+   "player": "Glacier (Center)",
+   "text": "Glacier (Center) lets one rip from the left circle!",
+   "detail": {
+    "location": "left_circle",
+    "power": 0.9
+   }
+  },
+  {
+   "idx": 5,
+   "period": 1,
+   "clock": "0:56",
+   "type": "save",
+   "team": "Red",
+   "player": "Wall (Goalie)",
+   "text": "Wall (Goalie) gloves it down -- Glacier (Center) denied.",
+   "detail": {
+    "other": "Glacier (Center)"
+   }
+  },
+  {
+   "idx": 6,
+   "period": 1,
+   "clock": "0:56",
+   "type": "pass",
+   "team": "Red",
+   "player": "Wall (Goalie)",
+   "text": "Wall (Goalie) feeds it over to Moose (Center).",
+   "detail": {
+    "other": "Moose (Center)"
+   }
+  },
+  {
+   "idx": 7,
+   "period": 1,
+   "clock": "0:55",
+   "type": "pass",
+   "team": "Red",
+   "player": "Tank (Defense)",
+   "text": "Tank (Defense) feeds it over to Sparky (Wing).",
+   "detail": {
+    "other": "Sparky (Wing)"
+   }
+  },
+  {
+   "idx": 8,
+   "period": 1,
+   "clock": "0:51",
+   "type": "check",
+   "team": "Blue",
+   "player": "Frosty (Defense)",
+   "text": "BIG HIT! Frosty (Defense) lines up Tank (Defense) and the puck squirts loose.",
+   "detail": {
+    "other": "Tank (Defense)"
+   }
+  },
+  {
+   "idx": 9,
+   "period": 1,
+   "clock": "0:50",
+   "type": "check",
+   "team": "Red",
+   "player": "Moose (Center)",
+   "text": "BIG HIT! Moose (Center) lines up Glacier (Center) and the puck squirts loose.",
+   "detail": {
+    "other": "Glacier (Center)"
+   }
+  },
+  {
+   "idx": 10,
+   "period": 1,
+   "clock": "0:47",
+   "type": "shot",
+   "team": "Blue",
+   "player": "Frosty (Defense)",
+   "text": "Shot by Frosty (Defense) from the slot.",
+   "detail": {
+    "location": "slot",
+    "power": 0.9
+   }
+  },
+  {
+   "idx": 11,
+   "period": 1,
+   "clock": "0:46",
+   "type": "save",
+   "team": "Red",
+   "player": "Wall (Goalie)",
+   "text": "Big save by Wall (Goalie)! Nothing doing for Frosty (Defense).",
+   "detail": {
+    "other": "Frosty (Defense)"
+   }
+  },
+  {
+   "idx": 12,
+   "period": 1,
+   "clock": "0:46",
+   "type": "pass",
+   "team": "Red",
+   "player": "Wall (Goalie)",
+   "text": "Wall (Goalie) feeds it over to Moose (Center).",
+   "detail": {
+    "other": "Moose (Center)"
+   }
+  },
+  {
+   "idx": 13,
+   "period": 1,
+   "clock": "0:45",
+   "type": "pass",
+   "team": "Red",
+   "player": "Tank (Defense)",
+   "text": "Tank (Defense) feeds it over to Moose (Center).",
+   "detail": {
+    "other": "Moose (Center)"
+   }
+  }
+ ]
+}

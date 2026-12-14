@@ -1,0 +1,19 @@
+{
+  "description": "Ten fictitious scout reports from one Agentic Hockey League game (Red vs Blue). Each report is about ONE main incident. Used by lessons/l6_intelligence_pipeline.py.",
+  "answer_key": {
+    "most_negative_player": "Frosty",
+    "top_goal_location": "left_circle"
+  },
+  "reports": [
+    {"id": 1, "report": "What a snipe!! Sparky (Red wing) walked into the left faceoff circle and roofed it short side. Frosty tried to close the gap but had no chance, and the bodies piled up in the slot never even saw it."},
+    {"id": 2, "report": "Ugh. Frosty (Blue D) tried a lazy cross-ice pass behind his own net and Red's center Moose picked it off. Third time this season he has done that, coach was NOT happy."},
+    {"id": 3, "report": "Wall, the Blue goalie, stoned Sparky on a one-timer from the slot. Pure robbery, Sparky slammed his stick on the ice."},
+    {"id": 4, "report": "Moose banged home a rebound from the slot after a goalmouth scramble. Ugly goal but they all count for Red."},
+    {"id": 5, "report": "Frosty fanned on the puck at his own blue line - just whiffed on it completely. Sparky raced in alone but Wall bailed his defenseman out."},
+    {"id": 6, "report": "Blizzard (Blue wing) one-timed a cross-ice feed from the left circle, top shelf where mama hides the cookies. Blue is on the board!"},
+    {"id": 7, "report": "Credit where it's due: Frosty threw a huge, clean hit on Sparky in the neutral zone and then blocked a shot from the point. Best shift of his night."},
+    {"id": 8, "report": "Moose got greedy, tried to deke three guys at the Blue line and coughed it up. Blue went the other way on an odd-man rush."},
+    {"id": 9, "report": "Sparky AGAIN from the left circle! Wrist shot through traffic. A few fans swore it came from the slot, but the replay clearly shows him on the left dot."},
+    {"id": 10, "report": "Frosty's clearing attempt went straight up the middle onto Sparky's stick. Red kept the zone for another forty seconds while the Blue defense was stuck out there, exhausted."}
+  ]
+}
