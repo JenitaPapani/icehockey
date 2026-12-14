@@ -31,7 +31,7 @@ cd agentic_hockey
 python -m venv hockey_a
 # Windows:  hockey_a\Scripts\activate        macOS/Linux:  source hockey_a/bin/activate
 # (or: conda create -n hockey_a python=3.11 -y && conda activate hockey_a)
-pip install -r requirements.txt
+pip install -r requirements-dev.txt     # full laptop setup: app + PyGame rink window + tests
 
 copy .env.example .env        # Windows   (macOS/Linux: cp .env.example .env)
 # then edit .env and set NVIDIA_API_KEY=nvapi-...   (from https://build.nvidia.com)
@@ -94,11 +94,13 @@ streamlit run streamlit_app.py
 
 Press **Start both teams**, then **Drop the puck**. With no key, pick *Mock* brains to play offline.
 
+`requirements.txt` holds only what the Streamlit app needs (Streamlit Cloud installs this file). The PyGame window and the tests are in `requirements-dev.txt`.
+
 **Deploy on Streamlit Community Cloud:**
 
 1. Push this folder to GitHub (for example `JenitaPapani/icehockey`). The `.gitignore` keeps `.env` and `secrets.toml` out.
 2. Go to [share.streamlit.io](https://share.streamlit.io) → **Create app** → pick the repo, branch `main`, main file `streamlit_app.py`.
-3. Open **Advanced settings**: choose Python 3.12 and paste `NVIDIA_API_KEY = "nvapi-..."` into **Secrets**. Then **Deploy**.
+3. Open **Advanced settings**: choose Python 3.12 (3.13 and 3.14 also work) and paste `NVIDIA_API_KEY = "nvapi-..."` into **Secrets**. Then **Deploy**.
 4. Your key is used by everyone who opens the app, so keep the app **private** (App settings → Sharing). Or leave Secrets empty and paste the key into the sidebar each time.
 
 Teams stop calling the model automatically when the game reaches *Final*, which saves your quota. One NIM team vs one Mock team halves the calls.

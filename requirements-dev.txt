@@ -1,0 +1,5 @@
+# Everything in requirements.txt + the PyGame rink window + tests (for running on your own laptop).
+-r requirements.txt
+pygame>=2.5
+pytest>=8.0
+httpx>=0.27
